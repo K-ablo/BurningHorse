@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "experience": 0,
+  "cookingtime": 100,
+  "ingredient": "burning_horse:raw_horse_meat",
+  "result": {
+    "id": "burning_horse:cooked_horse_meat"
+  }
+}

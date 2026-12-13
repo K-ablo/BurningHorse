@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "burning_horse:onion",
+    "burning_horse:flint_knife"
+  ],
+  "result": {
+    "id": "burning_horse:half_onion",
+    "count": 2
+  }
+}

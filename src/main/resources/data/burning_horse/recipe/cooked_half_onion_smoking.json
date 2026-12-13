@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "experience": 10,
+  "cookingtime": 100,
+  "ingredient": "burning_horse:half_onion",
+  "result": {
+    "id": "burning_horse:cooked_half_onion"
+  }
+}

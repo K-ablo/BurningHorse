@@ -1,0 +1,14 @@
+{
+  "item.burning_horse.onion": "Onion",
+  "item.burning_horse.cooked_onion": "Cooked Onion",
+  "item.burning_horse.half_onion": "Half an Onion",
+  "item.burning_horse.cooked_half_onion": "Cooked Half an Onion",
+  "item.burning_horse.flint_knife": "Flint Knife",
+  "item.burning_horse.raw_horse_meat": "Raw Horse Meat",
+  "item.burning_horse.cooked_horse_meat": "Cooked Horse Meat",
+
+  "modmenu.descriptionTranslation.burning_horse": "Just Eat an Onion and Relax (I dont think thats possible but at least try it)",
+  "modmenu.nameTranslation.burning_horse": "Burning Horse",
+
+  "cvtab.burning_horse.burning_horse_tab": "The Horse Is Burning"
+}

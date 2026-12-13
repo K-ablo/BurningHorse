@@ -1,0 +1,13 @@
+{
+  "item.burning_horse.onion": "Soğan",
+  "item.burning_horse.cooked_onion": "Pişmiş Soğan",
+  "item.burning_horse.half_onion": "Yarım Soğan",
+  "item.burning_horse.cooked_half_onion": "Pişmiş Yarım Soğan",
+  "item.burning_horse.flint_knife": "Çakmak Taşı Bıçağı",
+  "item.burning_horse.raw_horse_meat": "Çiğ At Eti",
+  "item.burning_horse.cooked_horse_meat": "Pişmiş At Eti",
+
+  "modmenu.descriptionTranslation.burning_horse": "Bir Soğan Ye ve Rahatla (Mümkün olduğunu düşünmüyorum ama en azından dene)",
+
+  "cvtab.burning_horse.burning_horse_tab": "The Horse Is Burning"
+}

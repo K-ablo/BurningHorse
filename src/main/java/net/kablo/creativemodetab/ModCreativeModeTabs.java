@@ -20,10 +20,12 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.FLINT_KNIFE);
                         output.accept(ModItems.RAW_HORSE_MEAT);
                         output.accept(ModItems.COOKED_HORSE_MEAT);
+                        output.accept(ModItems.HORSE_SANDWICH);
                         output.accept(ModItems.ONION);
                         output.accept(ModItems.COOKED_ONION);
                         output.accept(ModItems.HALF_ONION);
                         output.accept(ModItems.COOKED_HALF_ONION);
+                        output.accept(ModItems.MCDG2SS);
 
                     }).build());
 

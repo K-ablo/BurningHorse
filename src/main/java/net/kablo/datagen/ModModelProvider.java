@@ -25,5 +25,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.createFlatItemModel(ModItems.FLINT_KNIFE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.createFlatItemModel(ModItems.RAW_HORSE_MEAT, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.createFlatItemModel(ModItems.COOKED_HORSE_MEAT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.createFlatItemModel(ModItems.HORSE_SANDWICH, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.createFlatItemModel(ModItems.MCDG2SS, ModelTemplates.FLAT_ITEM);
     }
 }

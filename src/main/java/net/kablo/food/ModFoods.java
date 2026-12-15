@@ -56,13 +56,18 @@ public class ModFoods {
             .build();
 
 
-    public static final FoodProperties RAW_HORSE_MEAT = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5f).alwaysEdible().build();
+    public static final FoodProperties RAW_HORSE_MEAT = new FoodProperties.Builder().nutrition(4).saturationModifier(0.5f).build();
 
     public static final Consumable RAW_HORSE_MEAT_CONSUMABLE = Consumables.defaultFood().build();
 
 
-    public static final FoodProperties COOKED_HORSE_MEAT = new FoodProperties.Builder().nutrition(10).saturationModifier(0.75f).alwaysEdible().build();
+    public static final FoodProperties COOKED_HORSE_MEAT = new FoodProperties.Builder().nutrition(10).saturationModifier(0.75f).build();
 
     public static final Consumable COOKED_HORSE_MEAT_CONSUMABLE = Consumables.defaultFood().build();
+
+
+    public static final FoodProperties HORSE_SANDWICH = new FoodProperties.Builder().nutrition(15).saturationModifier(0.4f).alwaysEdible().build();
+
+    public static final Consumable HORSE_SANDWICH_CONSUMABLE = Consumables.defaultFood().build();
 
 }

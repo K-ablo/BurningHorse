@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "burning_horse:cooked_horse_meat",
+    "minecraft:bread",
+    "minecraft:bread"
+  ],
+  "result": {
+    "id": "burning_horse:horse_sandwich"
+  }
+}

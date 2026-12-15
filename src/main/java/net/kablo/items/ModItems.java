@@ -9,7 +9,9 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.item.component.Compostable;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 import java.util.function.Function;
@@ -39,6 +41,14 @@ public class ModItems {
 
     public static final Item COOKED_HORSE_MEAT = registerIem("cooked_horse_meat",
             p -> new Item(p.food(ModFoods.COOKED_HORSE_MEAT, ModFoods.COOKED_HORSE_MEAT_CONSUMABLE)));
+
+    public static final Item HORSE_SANDWICH = registerIem("horse_sandwich",
+            p -> new Item(p.food(ModFoods.HORSE_SANDWICH, ModFoods.HORSE_SANDWICH_CONSUMABLE)));
+
+    public static final Item MCDG2SS = registerIem("mcdg2ss",
+            p -> new Item(p.sword(ToolMaterial.NETHERITE,999999999,99999999999999999999f)
+                    .durability(999999999)
+                    .compostable(ContextIntProviders.COMPOSTABLE_MEDIUM_HIGH)));
 
 
     private static Item registerIem(String name, Function<Item.Properties, Item> function) {
